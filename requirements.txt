@@ -1,0 +1,9 @@
+streamlit
+pandas
+pdfplumber
+pdf2image
+pytesseract
+docx2txt
+reportlab
+openpyxl
+Pillow
